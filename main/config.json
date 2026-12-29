@@ -1,0 +1,129 @@
+{
+  "personalInfo": {
+    "name": "Your Name",
+    "title": "Portfolio",
+    "bio": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    "profilePicture": ""
+  },
+  "theme": {
+    "light-theme": {
+      "--bg-color": "#dcd6c7",
+      "--text-color": "#080605",
+      "--card-bg": "#c26579",
+      "--card-text": "#080605",
+      "--accent-color": "#c26579",
+      "--accent-hover": "#c26579",
+      "--border-color": "#b6b4b3",
+      "--nav-bg": "#5f4542",
+      "--nav-text": "#dcd6c7",
+      "--explorer-bg": "#292829",
+      "--explorer-text": "#080605",
+      "--player-bg": "#",
+      "--player-text": "#080605",
+      "--toggle-bg": "#b6b4b3",
+      "--toggle-text": "#080605",
+      "--modal-bg": "#292829",
+      "--modal-content-bg": "#dcd6c7",
+      "--modal-text": "#080605"
+    },
+    "dark-theme": {
+      "--bg-color": "#292829",
+      "--text-color": "#e4e2e3",
+      "--card-bg": "#5f4542",
+      "--card-text": "#e4e2e3",
+      "--accent-color": "#c26579",
+      "--accent-hover": "#292829",
+      "--border-color": "#5f4542",
+      "--nav-bg": "#c26579",
+      "--nav-text": "#e4e2e3",
+      "--explorer-bg": "#292829",
+      "--explorer-text": "#e4e2e3",
+      "--player-bg": "#5f4542",
+      "--player-text": "#e4e2e3",
+      "--toggle-bg": "#5f4542",
+      "--toggle-text": "#e4e2e3",
+      "--modal-bg": "rgba(8, 6, 5, 0.9)",
+      "--modal-content-bg": "#292829",
+      "--modal-text": "#e4e2e3"
+    }
+  },
+  "files": {
+    "audio": {
+      "root": "Audio/",
+      "categories": {
+        "La-Takan Project": [
+          "bgm_1.ogg",
+          "bgm_2.wav",
+          "music_charSelect.ogg",
+          "status_defeat.ogg",
+          "status_victory.ogg"
+        ],
+        "Others": [
+          "Short Melody.mp3"
+        ],
+        "Uncertain Bonds": [
+          "ch0_memory.ogg",
+          "ch0_rain.ogg",
+          "ch0_timeskip.ogg",
+          "ch1_school.ogg",
+          "ch2_acacia.ogg",
+          "ch3_choices.ogg",
+          "ch3_tension.ogg",
+          "ch4_uncertainty.ogg"
+        ]
+      }
+    },
+    "images": {
+      "categories": {
+        "ArtBoard": [
+          "ArtBoard_1.png",
+          "ArtBoard_2.png"
+        ],
+        "Photography": [
+          "IMG_20230321_161137.jpg",
+          "IMG20230308181623.jpg",
+          "IMG20230310174455.jpg",
+          "IMG20230320115407.jpg",
+          "IMG20230419163218~2.jpg",
+          "IMG20241204170922.jpg",
+          "IMG20250227111123.jpg",
+          "IMG20250319130838.jpg",
+          "IMG20250420051029.jpg",
+          "IMG20251123212756.jpg"
+        ]
+      }
+    },
+    "video": {
+      "categories": {
+        "Group Projects": [
+          "An Istorya ni Magnindan.mp4",
+          "Minumulto.mov",
+          "Sling Fever Game.mp4"
+        ],
+        "Learning Phase": [
+          "Face Animation.mp4",
+          "Fire Animation.mp4",
+          "Freestyle Animation.mp4",
+          "Jump Animation.mp4",
+          "Leaf Animation.mp4",
+          "Pendelum Animation.gif"
+        ],
+        "Others": [
+          "Foley Showcase.mp4",
+          "Freehand Art Portfolio.mp4",
+          "J-RUN Pitchdeck.mp4",
+          "Pepper the Pizza Cat Concept.mp4",
+          "Pokemon Game Review.mp4"
+        ]
+      }
+    },
+    "games": {
+      "categories": {
+        "itch.io": [
+          "<iframe frameborder=\"0\" src=\"https://itch.io/embed/4659841?border_width=5&amp;bg_color=8fb3b4&amp;fg_color=7e2328&amp;link_color=793737&amp;border_color=662322\" width=\"216\" height=\"175\"><a href=\"https://zrancif.itch.io/j-run\">J-RUN by zrancif</a></iframe>",
+          "<iframe frameborder=\"0\" src=\"https://itch.io/embed/5079981?border_width=5&amp;bg_color=4f4234&amp;link_color=914a25&amp;border_color=4a1b1e\" width=\"216\" height=\"175\"><a href=\"https://zrancif.itch.io/jackstones\">Jackstones! by zrancif</a></iframe>"
+        ]
+      }
+    }
+  }
+}
