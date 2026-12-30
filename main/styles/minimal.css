@@ -38,6 +38,23 @@ body {
   overflow-x: hidden;
 }
 
+code {
+  background-color: var(--card-bg);
+  color: var(--accent-color);
+  padding: 0.15rem 0.4rem;
+  border-radius: 2px;
+  border: 1px solid var(--border-color);
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.9em;
+  font-weight: 700;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid var(--border-color);
+  margin: 1.5rem 0;
+}
+
 a { color: var(--accent-color); text-decoration: none; }
 a:hover { color: var(--accent-hover); text-decoration: underline; }
 
@@ -236,7 +253,7 @@ a:hover { color: var(--accent-hover); text-decoration: underline; }
   padding: 3rem;
   border-radius: var(--radius);
   border: 1px solid var(--border-color);
-  max-width: 700px;
+  max-width: 80vw;
 }
 
 .profile-pic-placeholder {
@@ -254,7 +271,7 @@ a:hover { color: var(--accent-hover); text-decoration: underline; }
   border: 1px solid var(--border-color);
 }
 
-.profile-pic-placeholder::before { content: "Img"; }
+/* .profile-pic-placeholder::before { content: "Img"; } */
 
 .profile-info h1 {
   font-size: 1.75rem;
@@ -267,8 +284,10 @@ a:hover { color: var(--accent-hover); text-decoration: underline; }
 .profile-info p {
   color: var(--card-text);
   font-size: 1rem;
-  max-width: 380px;
+  max-width: 60vw;
   opacity: 0.8;
+  white-space: pre-wrap;
+  text-align: left;
 }
 
 /* Games — horizontal scroll, no cards */
@@ -611,4 +630,5 @@ a:hover { color: var(--accent-hover); text-decoration: underline; }
   .image-showcase { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
   .video-showcase { grid-template-columns: 1fr; }
   .section h2, .image-category h3 { font-size: 1.5rem; }
+  }
 }

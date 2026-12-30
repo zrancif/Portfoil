@@ -45,7 +45,14 @@ function applyPersonalInfo() {
   if (nameEl) nameEl.textContent = info.name;
 
   const bioEl = document.getElementById('portfolio-bio');
-  if (bioEl) bioEl.textContent = info.bio;
+  if (bioEl) {
+    const safe = info.bio
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/`([^`]+)`/g, '<code>$1</code>');
+    bioEl.innerHTML = safe;
+  }
 
   const picEl = document.querySelector('.profile-pic-placeholder');
   if (picEl && info.profilePicture) {

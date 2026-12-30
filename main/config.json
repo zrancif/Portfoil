@@ -1,9 +1,9 @@
 {
   "personalInfo": {
-    "name": "Your Name",
-    "title": "Portfolio",
-    "bio": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
-    "profilePicture": ""
+    "name": "zrancif",
+    "title": "Showcase",
+    "bio": "F.M.D.\nAn aspiring game devloper with too much interests, all with equal intensity. Holds confidence in colors and literary related works. Wants to try everything. Tried stuff are listed below.\n\n`Krita`|`Affinity`|`DaVinci Resolve`|`Capcut`|`Blender`|`IbisPaint`\n\n`Art`|`Animation`|`Photography`|`Image Editing`|`Game Development`|`Graphic Design`|`Typography`|\n`Low-Poly 3D Modelling and Animating`|`Video/Short Film Production`|`HTML/CSS/JS`|`Foley Production`|\n`Poetry`|`Few Magic Tricks`|`Recorder`|`Tin Whistle`|`Dance`|`Stealth Walking`",
+    "profilePicture": "Images/Avatar.png"
   },
   "theme": {
     "light-theme": {
@@ -30,7 +30,7 @@
       "--bg-color": "#292829",
       "--text-color": "#e4e2e3",
       "--card-bg": "#5f4542",
-      "--card-text": "#e4e2e3",
+      "--card-text": "#b6b4b3",
       "--accent-color": "#c26579",
       "--accent-hover": "#292829",
       "--border-color": "#5f4542",
