@@ -411,7 +411,8 @@ a:hover { color: var(--accent-hover); text-decoration: none; text-shadow: 0 0 8p
 }
 
 .video-thumbnail video,
-.video-thumbnail img {
+.video-thumbnail img,
+.video-thumbnail iframe {
   width: 100%;
   height: 100%;
   object-fit: cover;
