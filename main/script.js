@@ -128,7 +128,7 @@ function renderImages() {
       <div class="image-showcase">`;
 
     for (const file of files) {
-      const filePath = `Images/${category}/${file}`;
+      const filePath = encodeURI(`Images/${category}/${file}`);
       html += `<div class="image-card" onclick="openPreview('image', '${filePath}')">
         <img src="${filePath}" alt="${file}" loading="lazy" />
       </div>`;
@@ -153,7 +153,7 @@ function renderVideo() {
       <div class="video-grid">`;
 
     for (const file of files) {
-      const filePath = `Video/${category}/${file}`;
+      const filePath = encodeURI(`Video/${category}/${file}`);
       const nameWithoutExt = stripExtension(file);
       const isGif = file.toLowerCase().endsWith('.gif');
       const previewType = isGif ? 'image' : 'video';
@@ -212,7 +212,7 @@ function renderMusic() {
       <ul class="file-list">`;
 
     for (const file of files) {
-      const filePath = `${audioData.root}${category}/${file}`;
+      const filePath = encodeURI(`${audioData.root}${category}/${file}`);
       const displayName = stripExtension(file);
       const safeId = `audio-${category}-${file.replace(/[^a-zA-Z0-9]/g, '_')}`;
       html += `
