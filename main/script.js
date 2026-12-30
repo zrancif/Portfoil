@@ -153,21 +153,22 @@ function renderVideo() {
       <div class="video-grid">`;
 
     for (const file of files) {
-      const filePath = encodeURI(`Video/${category}/${file}`);
-      const nameWithoutExt = stripExtension(file);
+      const isYouTube = file.includes('<iframe') || file.includes('youtube.com/embed');
       const isGif = file.toLowerCase().endsWith('.gif');
-      const previewType = isGif ? 'image' : 'video';
+      const previewType = isYouTube ? 'html' : (isGif ? 'image' : 'video');
+      const nameWithoutExt = isYouTube ? 'YouTube Video' : stripExtension(file);
 
       let thumbnailHtml;
-
-      if (isGif) {
+      if (isYouTube) {
+        thumbnailHtml = file;
+      } else if (isGif) {
         thumbnailHtml = `
-          <img src="${filePath}" alt="${nameWithoutExt}" loading="lazy">
+          <img src="${encodeURI(`Video/${category}/${file}`)}" alt="${nameWithoutExt}" loading="lazy">
         `;
       } else {
         thumbnailHtml = `
           <video
-            src="${filePath}"
+            src="${encodeURI(`Video/${category}/${file}`)}"
             muted
             autoplay
             loop
@@ -180,7 +181,7 @@ function renderVideo() {
 
       html += `
         <div class="video-card"
-             onclick="openPreview('${previewType}', '${filePath}')">
+             onclick="openPreview('${previewType}', '${isYouTube ? encodeURIComponent(file) : encodeURI(`Video/${category}/${file}`)}')">
 
           <div class="video-thumbnail">
             ${thumbnailHtml}
@@ -276,6 +277,8 @@ function openPreview(type, src) {
     content = `<img src="${src}" alt="Preview" />`;
   } else if (type === 'video') {
     content = `<video controls playsinline src="${src}"></video>`;
+  } else if (type === 'html') {
+    content = decodeURIComponent(src);
   }
 
   body.innerHTML = content;

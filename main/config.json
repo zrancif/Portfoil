@@ -96,9 +96,9 @@
     "video": {
       "categories": {
         "Group Projects": [
-          "An Istorya ni Magnindan.mp4",
-          "Minumulto.mov",
-          "Sling Fever Game.mp4"
+          "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/mGbt-e6aaks?si=jtiTQCmhw02jftKA\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/xROi-rNl_CM?si=mF55aVKGB4EmW065\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/9zeVtVtPJHk?si=pMulv_HEMjyNTZFJ\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>"
         ],
         "Learning Phase": [
           "Face Animation.mp4",
@@ -110,10 +110,10 @@
         ],
         "Others": [
           "Foley Showcase.mp4",
-          "Freehand Art Portfolio.mp4",
-          "J-RUN Pitchdeck.mp4",
-          "Pepper the Pizza Cat Concept.mp4",
-          "Pokemon Game Review.mp4"
+          "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/DcPAWSTU-Q8?si=qph6vQer9eguchW6\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/x3lsavKFq3g?si=7KF6riVgeWOtVysN\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/LOE_e9DabW4?si=iafqCYf4kECN3Z5-\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+          "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/a0u4t_6sPU8?si=pNVO1d_eN1rtUVr-\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>"
         ]
       }
     },
